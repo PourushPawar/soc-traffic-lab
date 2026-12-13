@@ -72,8 +72,7 @@ During live baseline testing of the endpoint, real-time telemetry captured the f
 
 ## 🚀 Next Steps (Upcoming Quests)
 - [x] **Quest 1:** Deploy live web telemetry & document SOC key metrics baseline.
-- [ ] **Quest 2:** Traffic pattern analysis—identifying abnormal spikes, drops, and bot signatures.
-- [ ] **Quest 3:** OSINT & Social Listening—monitoring brand mentions, typosquatting, and external threat signals.
+
 
 ---
 
