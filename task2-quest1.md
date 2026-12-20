@@ -15,7 +15,7 @@ Set up continuous, free monitoring for the live **`soc-traffic-lab`** website us
 ## 🖥️ Unified SOC Monitoring Dashboard
 Consolidated view displaying real-time availability status, performance score, crawl/HTTP error state, and SOC triage matrix:
 
-![SOC Website Monitoring Dashboard](dashboard.png)
+![SOC Website Monitoring Dashboard](intermediate-quest1.png)
 
 ---
 
